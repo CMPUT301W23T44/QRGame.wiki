@@ -17,6 +17,9 @@ git add
 git commit
 git push
 ```
+
+#Team Meeting
+
 # Part1
 
 [Team member](https://github.com/CMPUT301W23T44/QRGame/blob/main/doc/team.txt)
