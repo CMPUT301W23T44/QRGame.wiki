@@ -1,6 +1,6 @@
 Welcome to the QRGame wiki!
 
-Get started by cloning the repo
+Get started by cloning the repo:
 ```
 git init
 git clone <URL>
