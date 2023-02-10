@@ -1,3 +1,3 @@
 # User Interface
-<img src="https://user-images.githubusercontent.com/77351310/218056155-3b27e889-3141-4d70-aad2-a8a330368f5b.png"  width="60%" height="30%">
+<img src="https://user-images.githubusercontent.com/77351310/218056155-3b27e889-3141-4d70-aad2-a8a330368f5b.png"  width="10%" height="10%">
 
