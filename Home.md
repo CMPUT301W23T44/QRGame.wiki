@@ -22,6 +22,7 @@ git push
 [Team member](https://github.com/CMPUT301W23T44/QRGame/blob/main/doc/team.txt)
 
 #part 2
+[Product Backlog](https://github.com/CMPUT301W23T44/QRGame/wiki/Project-Backlog)
 
 [User interface and StoryBoard Sequence](https://github.com/CMPUT301W23T44/QRGame/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 
