@@ -1,12 +1,12 @@
 Welcome to the QRGame wiki!
 
 Get started by cloning the repo
-'''
+```
 git init
 git clone <URL>
 git pull
 git remote add origin <URL>
-'''
+```
 
 Some basic Git commands are:
 ```
