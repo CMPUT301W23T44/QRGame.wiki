@@ -17,11 +17,11 @@ git add
 git commit
 git push
 ```
-#Part1
+# Part1
 
 [Team member](https://github.com/CMPUT301W23T44/QRGame/blob/main/doc/team.txt)
 
-#part 2
+# Part 2
 
 [Product Backlog](https://github.com/CMPUT301W23T44/QRGame/wiki/Project-Backlog)
 
