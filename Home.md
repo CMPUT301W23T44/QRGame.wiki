@@ -18,5 +18,6 @@ git commit
 git push
 ```
 #part 2
+
 [User interface and StoryBoard Sequence](https://github.com/CMPUT301W23T44/QRGame/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 
