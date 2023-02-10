@@ -18,7 +18,8 @@ git commit
 git push
 ```
 #Part1
-[Team member]
+
+[Team member](https://github.com/CMPUT301W23T44/QRGame/blob/main/doc/team.txt)
 
 #part 2
 
