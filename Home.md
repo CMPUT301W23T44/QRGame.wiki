@@ -18,7 +18,7 @@ git commit
 git push
 ```
 
-#Team Meeting
+# Team Meeting
 
 # Part1
 
