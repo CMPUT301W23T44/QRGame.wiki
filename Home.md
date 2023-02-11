@@ -26,7 +26,7 @@ git push
 
 # Part 2
 
-[Product Backlog](https://github.com/CMPUT301W23T44/QRGame/wiki/Project-Backlog)
+[Product Backlog](https://github.com/CMPUT301W23T44/QRGame/wiki/Part2.Project-Backlog#qrgame-backlog)
 
 [User interface and StoryBoard Sequence](https://github.com/CMPUT301W23T44/QRGame/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 
