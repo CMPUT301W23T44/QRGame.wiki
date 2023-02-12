@@ -28,7 +28,7 @@ git push
 
 [Product Backlog](https://github.com/CMPUT301W23T44/QRGame/wiki/Part2.Project-Backlog#qrgame-backlog)
 
-[User interface and StoryBoard Sequence](https://github.com/CMPUT301W23T44/QRGame/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+[User interface and StoryBoard Sequence](https://github.com/CMPUT301W23T44/QRGame/wiki/Part2.User-Interface-Mockups-and-Storyboard-Sequences)
 
 [CRC Card](https://github.com/CMPUT301W23T44/QRGame/wiki/Part-2.CRC-Card)
 
