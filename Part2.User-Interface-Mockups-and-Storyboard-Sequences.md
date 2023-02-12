@@ -3,5 +3,5 @@
 <img src="https://user-images.githubusercontent.com/77351310/218295482-41c9c6c7-036b-41e5-a7d7-e420197c2c2c.png"  width="25%" height="25%">
 <img src="https://user-images.githubusercontent.com/77351310/218295519-783eb655-65ed-4edf-b937-4d88e8ef6612.png"  width="25%" height="25%">
 <img src="https://user-images.githubusercontent.com/77351310/218295687-62e1fb3c-1acf-42ce-948d-8d15497da3fa.png"  width="25%" height="25%">
-![e09ca47e1114403df7f9e941b4aa2b5](https://user-images.githubusercontent.com/77351310/218295914-11ed4664-33f3-4a2e-81e8-e0f8be856090.png)
+<img src="https://user-images.githubusercontent.com/77351310/218295914-11ed4664-33f3-4a2e-81e8-e0f8be856090.png"  width="25%" height="25%">
 </p>
