@@ -13,9 +13,9 @@
 <img src="https://user-images.githubusercontent.com/77351310/218363620-be9b2581-c420-492a-bc0c-900c99611faa.png" width="20%" height="20%">
 <img src="https://user-images.githubusercontent.com/77351310/218296889-b54969a8-a593-475b-b309-8278d36ed816.png"  width="20%" height="20%">
 <img src="https://user-images.githubusercontent.com/77351310/218363794-36a8d80a-5881-4e83-9545-3ca655af3517.png"  width="20%" height="20%">
-
 <img src="https://user-images.githubusercontent.com/116318709/218346632-195d0cde-e084-4522-a05d-82d2c078e0e7.png" width="20%" height="20%">
-
 </p>
 # Storyboard Sequences
-<img src="https://user-images.githubusercontent.com/77351310/218364180-d11d38b4-3256-4d85-bc1f-3f02d43f65f6.png" width="100%" height="100%">
+<p float="left">
+<img src="https://user-images.githubusercontent.com/77351310/218366418-9b578f95-e4b7-449a-9e3d-93899a3d8f5b.png" width="100%" height="100%">
+</p>
