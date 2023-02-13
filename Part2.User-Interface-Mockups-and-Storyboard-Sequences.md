@@ -17,3 +17,5 @@
 <img src="https://user-images.githubusercontent.com/116318709/218346632-195d0cde-e084-4522-a05d-82d2c078e0e7.png" width="20%" height="20%">
 
 </p>
+# Storyboard Sequences
+<img src="https://user-images.githubusercontent.com/77351310/218364180-d11d38b4-3256-4d85-bc1f-3f02d43f65f6.png" width="100%" height="100%">
