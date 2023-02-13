@@ -1,6 +1,5 @@
 # QRGame Backlog 
-_(WIP)_
-
+Below is a comprehensive list of all the user stories we will be covering in this project.
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
