@@ -20,5 +20,5 @@
 
 # Storyboard Sequences
 <p float="left">
-<img src="https://user-images.githubusercontent.com/77351310/218367404-008d3454-f8e6-4d1f-9a90-cb7d38570852.png" width="100%" height="100%">
+<img src="https://user-images.githubusercontent.com/77351310/218368091-676e1a96-99fd-4a85-a698-5d3eb06c0522.png" width="100%" height="100%">
 </p>
