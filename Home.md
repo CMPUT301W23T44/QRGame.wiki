@@ -28,10 +28,10 @@ Meeting Minutes February 10, 2023:
 - Edited and finalized the CRC cards and gained insight from each group member on what is missing
 
 Meeting Minutes March 4, 2023:
--All Members Present
--Divided work evenly to complete project part 3
--Set a deadline to push the code to main at March 11
--Sign the userstory backlog to each teammates
+- All Members Present
+- Divided work evenly to complete project part 3
+- Set a deadline to push the code to main at March 11
+- Sign the userstory backlog to each teammates
 
 
 # Part1
