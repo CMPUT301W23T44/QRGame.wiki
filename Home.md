@@ -32,6 +32,8 @@ Meeting Minutes March 4, 2023:
 -Divided work evenly to complete project part 3
 -Set a deadline to push the code to main at March 11
 -Sign the userstory backlog to each teammates
+
+
 # Part1
 
 [Team member](https://github.com/CMPUT301W23T44/QRGame/blob/main/doc/team.txt)
