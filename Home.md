@@ -26,6 +26,7 @@ Meeting Minutes February 10, 2023:
 - Started work on the UI Mockup and chose a basic color scheme and general model for menus and map 
 - Verified the completion of project backlog
 - Edited and finalized the CRC cards and gained insight from each group member on what is missing
+
 Meeting Minutes March 4, 2023:
 -All Members Present
 -Divided work evenly to complete project part 3
