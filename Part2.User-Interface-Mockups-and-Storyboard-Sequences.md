@@ -1,7 +1,7 @@
 # User Interface
 
 <p float="left">
-<img src="https://user-images.githubusercontent.com/77351310/224598882-f1b8a5eb-a18e-4fbd-8276-cc25266ed503.png"  width="20%" height="20%">
+<img src="https://user-images.githubusercontent.com/77351310/224599039-3bb95bdc-9793-4134-8f24-29512de610ab.png"  width="20%" height="20%">
 <img src="https://user-images.githubusercontent.com/77351310/218295519-783eb655-65ed-4edf-b937-4d88e8ef6612.png"  width="20%" height="20%">
 <img src="https://user-images.githubusercontent.com/77351310/218295687-62e1fb3c-1acf-42ce-948d-8d15497da3fa.png"  width="20%" height="20%">
 <img src="https://user-images.githubusercontent.com/77351310/218295914-11ed4664-33f3-4a2e-81e8-e0f8be856090.png"  width="20%" height="20%">
