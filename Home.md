@@ -19,7 +19,11 @@ git push
 ```
 
 # Team Meeting
-
+Meeting Minutes February 10, 2023:
+- Divided work evenly to complete project part 2
+- Started work on the UI Mockup and chose a basic color scheme and general model for menus and map 
+- Verified the completion of project backlog
+- Edited and finalized the CRC cards and gained insight from each group member on what is missing
 # Part1
 
 [Team member](https://github.com/CMPUT301W23T44/QRGame/blob/main/doc/team.txt)
