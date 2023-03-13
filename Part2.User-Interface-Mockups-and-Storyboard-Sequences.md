@@ -23,7 +23,7 @@
 # Storyboard Sequences
 <p float="left">
 
-<img src="https://user-images.githubusercontent.com/77351310/218591399-dc7ae3aa-99d6-4f88-b021-c601e5b566c1.png" width="100%" height="100%">
+<img src="https://user-images.githubusercontent.com/77351310/224600344-605a2937-10c6-4b26-8a0f-4a1d86f65521.png" width="100%" height="100%">
 <img src="https://user-images.githubusercontent.com/77351310/218591430-c7661d4a-21a4-4f5f-8212-dfa6bffac461.png" width="100%" height="100%">
 
 
