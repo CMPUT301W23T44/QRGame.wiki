@@ -18,7 +18,7 @@ git commit
 git push
 ```
 
-# Team Meeting
+## Team Meetings
 
 Meeting Minutes February 10, 2023:
 - All Members Present
@@ -31,16 +31,18 @@ Meeting Minutes March 4, 2023:
 - All Members Present
 - Divided work evenly to complete project part 3
 - Set a deadline to push the code to main at March 11
-- Sign the userstory backlog to each teammates
+- Assign the userstory backlog to each teammates
 
 
-# Part1
+
+
+## Part1
 
 [Team member](https://github.com/CMPUT301W23T44/QRGame/blob/main/doc/team.txt)
 
 
 
-# Part 2
+## Part 2
 
 [Product Backlog](https://github.com/CMPUT301W23T44/QRGame/wiki/Part2.Project-Backlog#qrgame-backlog)
 
