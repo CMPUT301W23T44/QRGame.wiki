@@ -24,8 +24,8 @@
 # Storyboard Sequences
 <p float="left">
 
-<img src="https://user-images.githubusercontent.com/77351310/229449740-04d29bf0-2b86-4264-8c1c-520541ae1c46.png" width="80%" height="50%">
-<img src="https://user-images.githubusercontent.com/77351310/229449873-994c8c9f-8ae6-469b-b3d7-1ac7ff6fc6b5.png" width=20%" height="50%">
+<img src="https://user-images.githubusercontent.com/77351310/229449740-04d29bf0-2b86-4264-8c1c-520541ae1c46.png" width="70%" height="50%">
+<img src="https://user-images.githubusercontent.com/77351310/229449873-994c8c9f-8ae6-469b-b3d7-1ac7ff6fc6b5.png" width=30%" height="50%">
 <img src="https://user-images.githubusercontent.com/77351310/229449982-60e66c02-32f1-4dc8-9a32-4ea096ddb593.png" width="50%" height="50%">
 <img src="https://user-images.githubusercontent.com/77351310/229450027-9da9b54d-5e36-401a-b825-80e3b2ca045f.png" width="50%" height="50%">
 
