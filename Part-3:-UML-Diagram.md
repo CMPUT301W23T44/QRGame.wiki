@@ -1,4 +1,4 @@
-#Part 4: UML Diagram of QRGame
+# Part 4: UML Diagram of QRGame
 ![QRGame UML](https://user-images.githubusercontent.com/116318709/229579781-c26d5bdd-c438-48fa-b678-1e5292ea98a1.png)
 
 
